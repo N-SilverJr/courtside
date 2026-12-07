@@ -1,0 +1,139 @@
+@import 'tailwindcss';
+
+/*
+ * CourtSide design system tokens.
+ * Direction: dark-first sports broadcast. Condensed uppercase display type,
+ * dense tabular numerals, hairline borders, minimal rounding, one warm accent
+ * (amber) for brand/selection and one cool accent (sky) for links/info.
+ * Red is reserved exclusively for LIVE.
+ */
+@theme {
+  /* Surfaces (elevation goes lighter) */
+  --color-court-bg: #0b0f14;
+  --color-court-bg-2: #121923;
+  --color-court-card: #18212d;
+  --color-court-raised: #1e2937;
+  --color-court-border: #273449;
+  --color-court-border-strong: #364761;
+
+  /* Text */
+  --color-court-text: #f8fafc;
+  --color-court-muted: #94a3b8;
+  --color-court-faint: #8090a5; /* ≥4.5:1 on every surface (WCAG AA) */
+
+  /* Accents */
+  --color-court-amber: #f59e0b;
+  --color-court-amber-soft: #fbbf24;
+  --color-court-sky: #38bdf8;
+  --color-court-live: #f87171; /* ≥4.5:1 as text on cards */
+  --color-court-ok: #22c55e;
+  --color-court-warn: #eab308;
+
+  /* Type */
+  --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Barlow Condensed', 'Inter Variable', ui-sans-serif, system-ui, sans-serif;
+
+  /* Compact type scale (avoid oversized headings) */
+  --text-2xs: 0.6875rem; /* 11px: eyebrows, table heads */
+  --text-2xs--line-height: 1rem;
+
+  /* Radii: deliberately small */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Motion */
+  --ease-snap: cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  --animate-live-pulse: live-pulse 1.6s ease-in-out infinite;
+  --animate-fade-in: fade-in 160ms var(--ease-snap);
+  --animate-slide-up: slide-up 200ms var(--ease-snap);
+
+  @keyframes live-pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.35; transform: scale(0.8); }
+  }
+  @keyframes fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  @keyframes slide-up {
+    from { opacity: 0; transform: translateY(6px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background: var(--color-court-bg);
+    color: var(--color-court-text);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -webkit-tap-highlight-color: transparent;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    min-height: 100dvh;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-court-sky);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: color-mix(in srgb, var(--color-court-amber) 35%, transparent);
+  }
+
+  /* Thin, unobtrusive scrollbars on desktop */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-court-border) transparent;
+  }
+}
+
+@layer utilities {
+  /* Tabular numerals wherever scores and stats appear. */
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Section eyebrow / table head style */
+  .eyebrow {
+    font-size: var(--text-2xs);
+    line-height: 1rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-court-muted);
+  }
+
+  .display {
+    font-family: var(--font-display);
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

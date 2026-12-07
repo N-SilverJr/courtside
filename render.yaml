@@ -1,0 +1,40 @@
+# Render Blueprint for the CourtSide API (free plan).
+# Free web services sleep after 15 minutes without traffic and take about a
+# minute to wake; the in-memory cache resets when they do (see docs/DEPLOYMENT.md).
+services:
+  - type: web
+    name: courtside-api
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm ci --include=dev && npm run build -w server
+    startCommand: npm run start -w server
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      # Vercel rewrite + Render's proxy sit in front of the API.
+      - key: TRUST_PROXY_HOPS
+        value: "2"
+      - key: ENABLE_ESPN
+        value: "true"
+      - key: ENABLE_EUROLEAGUE
+        value: "true"
+      - key: ENABLE_SPORTSCORE
+        value: "true"
+      - key: THESPORTSDB_API_KEY
+        value: "123"
+      # Set these in the Render dashboard (not committed):
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_ANON_KEY
+        sync: false
+      - key: BALLDONTLIE_API_KEY
+        sync: false
+      - key: SPORTSCORE_API_KEY
+        sync: false

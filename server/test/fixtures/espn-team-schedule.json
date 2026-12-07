@@ -1,0 +1,4688 @@
+{
+ "timestamp": "2026-12-07T15:42:08Z",
+ "status": "success",
+ "season": {
+  "year": 2027,
+  "type": 2,
+  "name": "Regular Season",
+  "displayName": "2026-27",
+  "half": 1
+ },
+ "team": {
+  "id": "26",
+  "abbreviation": "UTAH",
+  "location": "Utah",
+  "name": "Jazz",
+  "displayName": "Utah Jazz",
+  "clubhouse": "https://www.espn.com/nba/team/_/name/utah/utah-jazz",
+  "color": "4e008e",
+  "logo": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+  "logoDark": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+  "recordSummary": "6-18",
+  "seasonSummary": "2026-27",
+  "standingSummary": "5th in Northwest Division",
+  "groups": {
+   "id": "11",
+   "parent": {
+    "id": "6"
+   },
+   "isConference": false
+  }
+ },
+ "events": [
+  {
+   "id": "401910075",
+   "date": "2026-12-02T03:00Z",
+   "name": "Utah Jazz at Golden State Warriors",
+   "shortName": "UTAH @ GS",
+   "season": {
+    "year": 2027,
+    "displayName": "2026-27"
+   },
+   "seasonType": {
+    "id": "2",
+    "type": 2,
+    "name": "Regular Season",
+    "abbreviation": "reg"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401910075",
+     "date": "2026-12-02T03:00Z",
+     "attendance": 18064,
+     "type": {
+      "id": "1",
+      "text": "Standard",
+      "abbreviation": "STD",
+      "slug": "standard",
+      "type": "standard"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "Chase Center",
+      "address": {
+       "city": "San Francisco",
+       "state": "CA"
+      }
+     },
+     "competitors": [
+      {
+       "id": "9",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": false,
+       "team": {
+        "id": "9",
+        "location": "Golden State",
+        "abbreviation": "GS",
+        "displayName": "Golden State Warriors",
+        "shortDisplayName": "Warriors",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/gs.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-06-25T21:17Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/gs.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:13Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2024-06-25T21:18Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/gs.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:14Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77a8546f-24bf-a333-8161-bf9f75396c49/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/gs/golden-state-warriors",
+          "text": "Clubhouse"
+         }
+        ]
+       },
+       "score": {
+        "value": 110.0,
+        "displayValue": "110"
+       },
+       "record": [
+        {
+         "id": "900",
+         "abbreviation": "Game",
+         "displayName": "Record Year To Date",
+         "shortDisplayName": "YTD",
+         "description": "Overall Record",
+         "type": "total",
+         "displayValue": "11-10"
+        },
+        {
+         "id": "61",
+         "displayName": "CONF",
+         "shortDisplayName": "CONF",
+         "description": "Conference Record",
+         "type": "vsconf",
+         "displayValue": "0-0"
+        }
+       ]
+      },
+      {
+       "id": "26",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": true,
+       "team": {
+        "id": "26",
+        "location": "Utah",
+        "abbreviation": "UTAH",
+        "displayName": "Utah Jazz",
+        "shortDisplayName": "Jazz",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2025-06-24T15:32Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:43Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz",
+          "text": "Clubhouse"
+         }
+        ]
+       },
+       "score": {
+        "value": 114.0,
+        "displayValue": "114"
+       },
+       "leaders": [
+        {
+         "name": "points",
+         "displayName": "Points",
+         "abbreviation": "Pts",
+         "leaders": [
+          {
+           "displayValue": "26",
+           "value": 26.0,
+           "athlete": {
+            "id": "4873138",
+            "lastName": "Bailey",
+            "displayName": "Ace Bailey",
+            "shortName": "A. Bailey",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4873138/ace-bailey"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "9",
+           "value": 9.0,
+           "athlete": {
+            "id": "3102530",
+            "lastName": "Nurkic",
+            "displayName": "Jusuf Nurkic",
+            "shortName": "J. Nurkic",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:3102530&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:3102530&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:3102530&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:3102530&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/3102530/jusuf-nurkic"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:3102530"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/3102530/jusuf-nurkic"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "abbreviation": "Reb",
+         "leaders": [
+          {
+           "displayValue": "10",
+           "value": 10.0,
+           "athlete": {
+            "id": "4397077",
+            "lastName": "Hayes",
+            "displayName": "Jaxson Hayes",
+            "shortName": "J. Hayes",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4397077/jaxson-hayes"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "record": [
+        {
+         "id": "900",
+         "abbreviation": "Game",
+         "displayName": "Record Year To Date",
+         "shortDisplayName": "YTD",
+         "description": "Overall Record",
+         "type": "total",
+         "displayValue": "5-17"
+        },
+        {
+         "id": "61",
+         "displayName": "CONF",
+         "shortDisplayName": "CONF",
+         "description": "Conference Record",
+         "type": "vsconf",
+         "displayValue": "0-0"
+        }
+       ]
+      }
+     ],
+     "notes": [],
+     "broadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "KJZZ-TV"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "Jazz+"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "0.0",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     }
+    }
+   ],
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910075/jazz-warriors",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910075",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "now",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910075",
+     "text": "Now",
+     "shortText": "Now",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "teamstats",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/matchup?gameId=401910075",
+     "text": "Team Stats",
+     "shortText": "Team Stats",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/boxscore/_/gameId/401910075",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910075",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910075",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "mobile",
+      "event"
+     ],
+     "href": "http://m.espn.com/nba/gamecast?gameId=401910075&action=summary",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910075",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "recap",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/recap?gameId=401910075",
+     "text": "Recap",
+     "shortText": "Recap",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910075",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "videos",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401910075",
+     "text": "Videos",
+     "shortText": "Videos",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/odds/_/gameId/401910075",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/nba/odds/_/gameId/401910075",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    }
+   ]
+  },
+  {
+   "id": "401910089",
+   "date": "2026-12-04T03:00Z",
+   "name": "Utah Jazz at Portland Trail Blazers",
+   "shortName": "UTAH @ POR",
+   "season": {
+    "year": 2027,
+    "displayName": "2026-27"
+   },
+   "seasonType": {
+    "id": "2",
+    "type": 2,
+    "name": "Regular Season",
+    "abbreviation": "reg"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401910089",
+     "date": "2026-12-04T03:00Z",
+     "attendance": 19367,
+     "type": {
+      "id": "1",
+      "text": "Standard",
+      "abbreviation": "STD",
+      "slug": "standard",
+      "type": "standard"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "Moda Center",
+      "address": {
+       "city": "Portland",
+       "state": "OR"
+      }
+     },
+     "competitors": [
+      {
+       "id": "22",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": true,
+       "team": {
+        "id": "22",
+        "location": "Portland",
+        "abbreviation": "POR",
+        "displayName": "Portland Trail Blazers",
+        "shortDisplayName": "Trail Blazers",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/por.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-06-25T21:17Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/por.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:13Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2024-06-25T21:18Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/por.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:14Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/ed294c02-3c44-db14-9e06-1b4e8cff9558/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/por/portland-trail-blazers",
+          "text": "Clubhouse"
+         }
+        ]
+       },
+       "score": {
+        "value": 118.0,
+        "displayValue": "118"
+       },
+       "record": [
+        {
+         "id": "900",
+         "abbreviation": "Game",
+         "displayName": "Record Year To Date",
+         "shortDisplayName": "YTD",
+         "description": "Overall Record",
+         "type": "total",
+         "displayValue": "15-7"
+        },
+        {
+         "id": "61",
+         "displayName": "CONF",
+         "shortDisplayName": "CONF",
+         "description": "Conference Record",
+         "type": "vsconf",
+         "displayValue": "0-0"
+        }
+       ]
+      },
+      {
+       "id": "26",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "26",
+        "location": "Utah",
+        "abbreviation": "UTAH",
+        "displayName": "Utah Jazz",
+        "shortDisplayName": "Jazz",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2025-06-24T15:32Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:43Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz",
+          "text": "Clubhouse"
+         }
+        ]
+       },
+       "score": {
+        "value": 109.0,
+        "displayValue": "109"
+       },
+       "leaders": [
+        {
+         "name": "points",
+         "displayName": "Points",
+         "abbreviation": "Pts",
+         "leaders": [
+          {
+           "displayValue": "22",
+           "value": 22.0,
+           "athlete": {
+            "id": "5041955",
+            "lastName": "Peterson",
+            "displayName": "Darryn Peterson",
+            "shortName": "D. Peterson",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:5041955&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:5041955&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:5041955&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:5041955&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/5041955/darryn-peterson"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:5041955"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/5041955/darryn-peterson"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "4",
+           "value": 4.0,
+           "athlete": {
+            "id": "4873138",
+            "lastName": "Bailey",
+            "displayName": "Ace Bailey",
+            "shortName": "A. Bailey",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4873138/ace-bailey"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "abbreviation": "Reb",
+         "leaders": [
+          {
+           "displayValue": "10",
+           "value": 10.0,
+           "athlete": {
+            "id": "4397077",
+            "lastName": "Hayes",
+            "displayName": "Jaxson Hayes",
+            "shortName": "J. Hayes",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4397077/jaxson-hayes"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "record": [
+        {
+         "id": "900",
+         "abbreviation": "Game",
+         "displayName": "Record Year To Date",
+         "shortDisplayName": "YTD",
+         "description": "Overall Record",
+         "type": "total",
+         "displayValue": "5-18"
+        },
+        {
+         "id": "61",
+         "displayName": "CONF",
+         "shortDisplayName": "CONF",
+         "description": "Conference Record",
+         "type": "vsconf",
+         "displayValue": "0-0"
+        }
+       ]
+      }
+     ],
+     "notes": [],
+     "broadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "KUNP 16"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "BlazerVision"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "3",
+        "type": "Away"
+       },
+       "media": {
+        "shortName": "KJZZ-TV"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "3",
+        "type": "Away"
+       },
+       "media": {
+        "shortName": "Jazz+"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      }
+     ],
+     "status": {
+      "clock": 720.0,
+      "displayClock": "12:00",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     }
+    }
+   ],
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910089/jazz-trail-blazers",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910089",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "now",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910089",
+     "text": "Now",
+     "shortText": "Now",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "teamstats",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/matchup?gameId=401910089",
+     "text": "Team Stats",
+     "shortText": "Team Stats",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/boxscore/_/gameId/401910089",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910089",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910089",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "mobile",
+      "event"
+     ],
+     "href": "http://m.espn.com/nba/gamecast?gameId=401910089&action=summary",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910089",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "recap",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/recap?gameId=401910089",
+     "text": "Recap",
+     "shortText": "Recap",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/playbyplay/_/gameId/401910089",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "videos",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401910089",
+     "text": "Videos",
+     "shortText": "Videos",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/odds/_/gameId/401910089",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/nba/odds/_/gameId/401910089",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    }
+   ]
+  },
+  {
+   "id": "401937097",
+   "date": "2026-12-06T22:00Z",
+   "name": "Milwaukee Bucks at Utah Jazz",
+   "shortName": "MIL @ UTAH",
+   "season": {
+    "year": 2027,
+    "displayName": "2026-27"
+   },
+   "seasonType": {
+    "id": "2",
+    "type": 2,
+    "name": "Regular Season",
+    "abbreviation": "reg"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401937097",
+     "date": "2026-12-06T22:00Z",
+     "attendance": 17867,
+     "type": {
+      "id": "1",
+      "text": "Standard",
+      "abbreviation": "STD",
+      "slug": "standard",
+      "type": "standard"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": true,
+     "ticketsAvailable": false,
+     "venue": {
+      "fullName": "Delta Center",
+      "address": {
+       "city": "Salt Lake City",
+       "state": "UT"
+      }
+     },
+     "competitors": [
+      {
+       "id": "26",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "winner": true,
+       "team": {
+        "id": "26",
+        "location": "Utah",
+        "abbreviation": "UTAH",
+        "displayName": "Utah Jazz",
+        "shortDisplayName": "Jazz",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2025-06-24T15:32Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:43Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz",
+          "text": "Clubhouse"
+         }
+        ]
+       },
+       "score": {
+        "value": 136.0,
+        "displayValue": "136"
+       },
+       "leaders": [
+        {
+         "name": "points",
+         "displayName": "Points",
+         "abbreviation": "Pts",
+         "leaders": [
+          {
+           "displayValue": "23",
+           "value": 23.0,
+           "athlete": {
+            "id": "4873138",
+            "lastName": "Bailey",
+            "displayName": "Ace Bailey",
+            "shortName": "A. Bailey",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4873138/ace-bailey"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4873138"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4873138/ace-bailey"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "name": "assists",
+         "displayName": "Assists",
+         "abbreviation": "Ast",
+         "leaders": [
+          {
+           "displayValue": "7",
+           "value": 7.0,
+           "athlete": {
+            "id": "4433627",
+            "lastName": "George",
+            "displayName": "Keyonte George",
+            "shortName": "K. George",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4433627&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4433627&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4433627&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4433627&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4433627/keyonte-george"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4433627"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4433627/keyonte-george"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "name": "rebounds",
+         "displayName": "Rebounds",
+         "abbreviation": "Reb",
+         "leaders": [
+          {
+           "displayValue": "9",
+           "value": 9.0,
+           "athlete": {
+            "id": "4397077",
+            "lastName": "Hayes",
+            "displayName": "Jaxson Hayes",
+            "shortName": "J. Hayes",
+            "links": [
+             {
+              "rel": [
+               "playercard",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "stats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/stats/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "stats",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=stats"
+             },
+             {
+              "rel": [
+               "splits",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/splits/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/gamelog/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "gamelog",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=gamelog"
+             },
+             {
+              "rel": [
+               "news",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/news/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "news",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=news"
+             },
+             {
+              "rel": [
+               "bio",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/bio/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "bio",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077&section=bio"
+             },
+             {
+              "rel": [
+               "overview",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/_/id/4397077/jaxson-hayes"
+             },
+             {
+              "rel": [
+               "overview",
+               "sportscenter",
+               "app",
+               "athlete"
+              ],
+              "href": "sportscenter://x-callback-url/showClubhouse?uid=s:40~l:46~a:4397077"
+             },
+             {
+              "rel": [
+               "advancedstats",
+               "desktop",
+               "athlete"
+              ],
+              "href": "https://www.espn.com/nba/player/advancedstats/_/id/4397077/jaxson-hayes"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "record": [
+        {
+         "id": "900",
+         "abbreviation": "Game",
+         "displayName": "Record Year To Date",
+         "shortDisplayName": "YTD",
+         "description": "Overall Record",
+         "type": "total",
+         "displayValue": "6-18"
+        },
+        {
+         "id": "61",
+         "displayName": "CONF",
+         "shortDisplayName": "CONF",
+         "description": "Conference Record",
+         "type": "vsconf",
+         "displayValue": "0-0"
+        }
+       ]
+      },
+      {
+       "id": "15",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "winner": false,
+       "team": {
+        "id": "15",
+        "location": "Milwaukee",
+        "abbreviation": "MIL",
+        "displayName": "Milwaukee Bucks",
+        "shortDisplayName": "Bucks",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/mil.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-06-25T21:17Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/mil.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:13Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2024-06-25T21:18Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/mil.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:14Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/f59bbabc-eedb-9ad2-c5dd-9bcd9f450a2f/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/mil/milwaukee-bucks",
+          "text": "Clubhouse"
+         }
+        ]
+       },
+       "score": {
+        "value": 109.0,
+        "displayValue": "109"
+       },
+       "record": [
+        {
+         "id": "900",
+         "abbreviation": "Game",
+         "displayName": "Record Year To Date",
+         "shortDisplayName": "YTD",
+         "description": "Overall Record",
+         "type": "total",
+         "displayValue": "5-19"
+        },
+        {
+         "id": "61",
+         "displayName": "CONF",
+         "shortDisplayName": "CONF",
+         "description": "Conference Record",
+         "type": "vsconf",
+         "displayValue": "0-0"
+        }
+       ]
+      }
+     ],
+     "notes": [],
+     "broadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "KJZZ-TV"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "Jazz+"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "3",
+        "type": "Away"
+       },
+       "media": {
+        "shortName": "MyMi"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "3",
+        "type": "Away"
+       },
+       "media": {
+        "shortName": "Bucks App"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      }
+     ],
+     "status": {
+      "clock": 720.0,
+      "displayClock": "12:00",
+      "period": 4,
+      "type": {
+       "id": "3",
+       "name": "STATUS_FINAL",
+       "state": "post",
+       "completed": true,
+       "description": "Final",
+       "detail": "Final",
+       "shortDetail": "Final"
+      }
+     }
+    }
+   ],
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401937097/bucks-jazz",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937097",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "now",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401937097",
+     "text": "Now",
+     "shortText": "Now",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "teamstats",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/matchup?gameId=401937097",
+     "text": "Team Stats",
+     "shortText": "Team Stats",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/boxscore/_/gameId/401937097",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "boxscore",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937097",
+     "text": "Box Score",
+     "shortText": "Box Score",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401937097",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "mobile",
+      "event"
+     ],
+     "href": "http://m.espn.com/nba/gamecast?gameId=401937097&action=summary",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "gamecast",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937097",
+     "text": "Gamecast",
+     "shortText": "Gamecast",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "recap",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/recap?gameId=401937097",
+     "text": "Recap",
+     "shortText": "Recap",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "pbp",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/playbyplay/_/gameId/401937097",
+     "text": "Play-by-Play",
+     "shortText": "Play-by-Play",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "videos",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/video?gameId=401937097",
+     "text": "Videos",
+     "shortText": "Videos",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/odds/_/gameId/401937097",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/nba/odds/_/gameId/401937097",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    }
+   ]
+  },
+  {
+   "id": "401937115",
+   "date": "2026-12-11T03:00Z",
+   "name": "Utah Jazz at Los Angeles Lakers",
+   "shortName": "UTAH @ LAL",
+   "season": {
+    "year": 2027,
+    "displayName": "2026-27"
+   },
+   "seasonType": {
+    "id": "2",
+    "type": 2,
+    "name": "Regular Season",
+    "abbreviation": "reg"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401937115",
+     "date": "2026-12-11T03:00Z",
+     "attendance": 0,
+     "type": {
+      "id": "1",
+      "text": "Standard",
+      "abbreviation": "STD",
+      "slug": "standard",
+      "type": "standard"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": false,
+     "ticketsAvailable": true,
+     "venue": {
+      "fullName": "crypto.com Arena",
+      "address": {
+       "city": "Los Angeles",
+       "state": "CA"
+      }
+     },
+     "competitors": [
+      {
+       "id": "13",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "team": {
+        "id": "13",
+        "location": "Los Angeles",
+        "abbreviation": "LAL",
+        "displayName": "Los Angeles Lakers",
+        "shortDisplayName": "Lakers",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/lal.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-06-25T21:17Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/lal.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:13Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2024-06-25T21:18Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/lal.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:14Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-09-03T13:50Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/2876e98b-b9bc-2920-4319-46e6943f8be4/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/lal/los-angeles-lakers",
+          "text": "Clubhouse"
+         }
+        ]
+       }
+      },
+      {
+       "id": "26",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "team": {
+        "id": "26",
+        "location": "Utah",
+        "abbreviation": "UTAH",
+        "displayName": "Utah Jazz",
+        "shortDisplayName": "Jazz",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2025-06-24T15:32Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:43Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz",
+          "text": "Clubhouse"
+         }
+        ]
+       }
+      }
+     ],
+     "notes": [],
+     "broadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "Spectrum Sports Net"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "Spectrum Sports Net +"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "3",
+        "type": "Away"
+       },
+       "media": {
+        "shortName": "KJZZ-TV"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "3",
+        "type": "Away"
+       },
+       "media": {
+        "shortName": "Jazz+"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      }
+     ],
+     "tickets": [
+      {
+       "id": "7942482",
+       "summary": "Tickets as low as $44",
+       "description": "Utah Jazz at Los Angeles Lakers",
+       "maxPrice": 18720.0,
+       "startingPrice": 44.0,
+       "numberAvailable": 7063,
+       "totalPostings": 2094,
+       "links": [
+        {
+         "rel": [
+          "tickets",
+          "desktop",
+          "event"
+         ],
+         "href": "https://www.vividseats.com/los-angeles-lakers-tickets-cryptocom-arena-12-10-2026--sports-nba-basketball/production/7942482?wsUser=717"
+        },
+        {
+         "rel": [
+          "tickets",
+          "desktop",
+          "venue"
+         ],
+         "href": "https://www.vividseats.com/crypto-arena-tickets/venue/1604?wsUser=717"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "0.0",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Thu, December 10th at 10:00 PM EST",
+       "shortDetail": "12/10 - 10:00 PM EST"
+      }
+     }
+    }
+   ],
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401937115/jazz-lakers",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401937115",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "now",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401937115",
+     "text": "Now",
+     "shortText": "Now",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/odds/_/gameId/401937115",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/nba/odds/_/gameId/401937115",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    }
+   ]
+  },
+  {
+   "id": "401910096",
+   "date": "2026-12-13T02:30Z",
+   "name": "Denver Nuggets at Utah Jazz",
+   "shortName": "DEN @ UTAH",
+   "season": {
+    "year": 2027,
+    "displayName": "2026-27"
+   },
+   "seasonType": {
+    "id": "2",
+    "type": 2,
+    "name": "Regular Season",
+    "abbreviation": "reg"
+   },
+   "timeValid": true,
+   "competitions": [
+    {
+     "id": "401910096",
+     "date": "2026-12-13T02:30Z",
+     "attendance": 0,
+     "type": {
+      "id": "1",
+      "text": "Standard",
+      "abbreviation": "STD",
+      "slug": "standard",
+      "type": "standard"
+     },
+     "timeValid": true,
+     "neutralSite": false,
+     "boxscoreAvailable": false,
+     "ticketsAvailable": true,
+     "venue": {
+      "fullName": "Delta Center",
+      "address": {
+       "city": "Salt Lake City",
+       "state": "UT"
+      }
+     },
+     "competitors": [
+      {
+       "id": "26",
+       "type": "team",
+       "order": 0,
+       "homeAway": "home",
+       "team": {
+        "id": "26",
+        "location": "Utah",
+        "abbreviation": "UTAH",
+        "displayName": "Utah Jazz",
+        "shortDisplayName": "Jazz",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2025-06-24T15:32Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:43Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/utah.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2025-06-24T15:34Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/77cea2fb-1388-b7c8-d171-2e72b3aecbfb/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/utah/utah-jazz",
+          "text": "Clubhouse"
+         }
+        ]
+       }
+      },
+      {
+       "id": "7",
+       "type": "team",
+       "order": 1,
+       "homeAway": "away",
+       "team": {
+        "id": "7",
+        "location": "Denver",
+        "abbreviation": "DEN",
+        "displayName": "Denver Nuggets",
+        "shortDisplayName": "Nuggets",
+        "logos": [
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/den.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "default"
+          ],
+          "lastUpdated": "2024-06-25T21:17Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/den.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:13Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard"
+          ],
+          "lastUpdated": "2024-06-25T21:18Z"
+         },
+         {
+          "href": "https://a.espncdn.com/i/teamlogos/nba/500-dark/scoreboard/den.png",
+          "width": 500,
+          "height": 500,
+          "alt": "",
+          "rel": [
+           "full",
+           "scoreboard",
+           "dark"
+          ],
+          "lastUpdated": "2024-06-25T21:14Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/primary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/primary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/primary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/primary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/primary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/primary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "primary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/secondary_logo_on_white_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_white_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/secondary_logo_on_black_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_black_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/secondary_logo_on_primary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_primary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/secondary_logo_on_secondary_color.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_on_secondary_color"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/secondary_logo_black.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_black"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         },
+         {
+          "href": "https://a.espncdn.com/guid/c4aceb39-0eb9-a30b-1120-9cb5b12b677a/logos/secondary_logo_white.png",
+          "width": 4096,
+          "height": 4096,
+          "alt": "",
+          "rel": [
+           "full",
+           "secondary_logo_white"
+          ],
+          "lastUpdated": "2026-07-22T20:23Z"
+         }
+        ],
+        "links": [
+         {
+          "rel": [
+           "clubhouse",
+           "desktop",
+           "team"
+          ],
+          "href": "https://www.espn.com/nba/team/_/name/den/denver-nuggets",
+          "text": "Clubhouse"
+         }
+        ]
+       }
+      }
+     ],
+     "notes": [],
+     "broadcasts": [
+      {
+       "type": {
+        "id": "1",
+        "shortName": "TV"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "KJZZ-TV"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      },
+      {
+       "type": {
+        "id": "4",
+        "shortName": "Streaming"
+       },
+       "market": {
+        "id": "2",
+        "type": "Home"
+       },
+       "media": {
+        "shortName": "Jazz+"
+       },
+       "lang": "en",
+       "region": "us",
+       "partnered": false
+      }
+     ],
+     "tickets": [
+      {
+       "id": "7431687",
+       "summary": "Tickets as low as $20",
+       "description": "Denver Nuggets at Utah Jazz",
+       "maxPrice": 4838.0,
+       "startingPrice": 20.0,
+       "numberAvailable": 2050,
+       "totalPostings": 587,
+       "links": [
+        {
+         "rel": [
+          "tickets",
+          "desktop",
+          "event"
+         ],
+         "href": "https://www.vividseats.com/utah-jazz-tickets-delta-center-12-12-2026/production/7431687?wsUser=717"
+        },
+        {
+         "rel": [
+          "tickets",
+          "desktop",
+          "venue"
+         ],
+         "href": "https://www.vividseats.com/vivint-smart-home-arena-tickets/venue/459?wsUser=717"
+        }
+       ]
+      }
+     ],
+     "status": {
+      "clock": 0.0,
+      "displayClock": "0.0",
+      "period": 0,
+      "type": {
+       "id": "1",
+       "name": "STATUS_SCHEDULED",
+       "state": "pre",
+       "completed": false,
+       "description": "Scheduled",
+       "detail": "Sat, December 12th at 9:30 PM EST",
+       "shortDetail": "12/12 - 9:30 PM EST"
+      }
+     }
+    }
+   ],
+   "links": [
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910096/nuggets-jazz",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "summary",
+      "sportscenter",
+      "app",
+      "event"
+     ],
+     "href": "sportscenter://x-callback-url/showGame?sportName=basketball&leagueAbbrev=nba&gameId=401910096",
+     "text": "Gamecast",
+     "shortText": "Summary",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "now",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/game/_/gameId/401910096",
+     "text": "Now",
+     "shortText": "Now",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "desktop",
+      "event"
+     ],
+     "href": "https://www.espn.com/nba/odds/_/gameId/401910096",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    },
+    {
+     "language": "en-US",
+     "rel": [
+      "odds",
+      "mobile",
+      "event"
+     ],
+     "href": "https://m.espn.com/nba/odds/_/gameId/401910096",
+     "text": "Odds",
+     "shortText": "Odds",
+     "isExternal": false,
+     "isPremium": false
+    }
+   ]
+  }
+ ],
+ "requestedSeason": {
+  "year": 2027,
+  "type": 2,
+  "name": "Regular Season",
+  "displayName": "2026-27"
+ }
+}

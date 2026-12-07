@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss 
+            xmlns:atom="http://www.w3.org/2005/Atom"
+            xmlns:dc="http://purl.org/dc/elements/1.1/"
+        version="2.0"
+>
+            
+        <channel>
+                            <link>
+                    https://www.cbssports.com
+                </link>
+            
+                                        <copyright>
+                    CBS Interactive Inc.
+                </copyright>
+            
+                                        <atom:link href="https://www.cbssports.com/rss/headlines/nba/" rel="self" />
+            
+                            <language>
+                    en-us
+                </language>
+            
+                                            <description>
+                    The latest sports news from CBSSports.com
+                </description>
+                        
+                                            <title>
+                    CBS Sports Headlines
+                </title>
+            
+                                        <lastBuildDate>
+                        Mon, 07 Dec 2026 15:20:20 +0000
+
+                </lastBuildDate>
+            
+                        
+                                                    <image>
+                                            <url>
+                                https://sports.cbsimg.net/fly/images/cbssports/logo-digital.png
+
+                        </url>
+                                        <title>
+                                                CBSSports.com
+                    </title>
+                                            <link>
+                                https://www.cbssports.com
+
+                        </link>
+                                    </image>
+            
+                        <item><title>
+                        Ranking NBA&#039;s biggest winners and losers of the week: Grizzlies shine on the big stage, Knicks look hungover
+                    </title><link>
+                                                https://www.cbssports.com/nba/news/ranking-nba-biggest-winners-losers-of-the-week-knicks-nuggets-grizzlies-rockets-dec-7/
+                    </link><description>
+                        Meanwhile, the Rockets are doing everything right and the Nuggets are doing everything wrong
+                    </description><pubDate>
+                        Mon, 07 Dec 2026 13:47:12 +0000
+                    </pubDate><dc:creator>
+                        Sam Quinn
+                    </dc:creator><guid isPermaLink="false">b9a8b838-b1c3-4c3d-a651-65c150e4a54a</guid><enclosure url="https://sportshub.cbsistatic.com/i/2026/12/07/e2490b37-d733-46be-bee7-1aff9a9a5ff2/edey-getty.png" length="4278633" type="image/png" /></item><item><title>
+                        Why Jontay Porter took a &#039;blowtorch&#039; to NBA career amid gambling addiction: &#039;I was risking everything&#039;
+                    </title><link>
+                                                https://www.cbssports.com/nba/news/jontay-porter-gambling-60-minutes-addiction/
+                    </link><description>
+                        Porter sits down with &#039;60 Minutes&#039; for his first televised interview since being banned from the NBA
+                    </description><pubDate>
+                        Sun, 06 Dec 2026 17:38:46 +0000
+                    </pubDate><dc:creator>
+                        Sam Quinn
+                    </dc:creator><guid isPermaLink="false">512e5e99-4940-4976-ab0b-bd09290c7b60</guid><enclosure url="https://sportshub.cbsistatic.com/i/2026/12/06/5ad13cfb-58da-413f-8bec-e9e5ca0ef656/jontay-getty.png" length="3850244" type="image/png" /></item><item><title>
+                        NBA Cup winners and losers: Grizzlies keep surprising; Tatum breaks out; Wemby-Flagg duel doesn&#039;t disappoint
+                    </title><link>
+                                                https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/
+                    </link><description>
+                        The NBA Cup will resume with the semifinals on Tuesday night with Celtics-Hawks and Spurs-Grizzlies
+                    </description><pubDate>
+                        Sun, 06 Dec 2026 13:42:48 +0000
+                    </pubDate><dc:creator>
+                        Brad Botkin
+                    </dc:creator><guid isPermaLink="false">86d21394-0597-4df0-a453-712c93c70160</guid><enclosure url="https://sportshub.cbsistatic.com/i/2026/12/06/18613ced-dcd8-47bf-8d1e-c3c46624c639/tatum-nba-cup-getty.png" length="2703561" type="image/png" /></item><item><title>
+                        Stephen Curry expected to return Monday: Warriors&#039; struggles during his absence show how much they need him
+                    </title><link>
+                                                https://www.cbssports.com/nba/news/stephen-curry-injury-return-golden-state-warriors/
+                    </link><description>
+                        Including the night Curry was injured, the Warriors have endured a rough 3-7 stretch
+                    </description><pubDate>
+                        Sun, 06 Dec 2026 00:59:06 +0000
+                    </pubDate><dc:creator>
+                        Jack Maloney
+                    </dc:creator><guid isPermaLink="false">0cd50381-5c10-4d5c-b16a-13767c2e3e52</guid><enclosure url="https://sportshub.cbsistatic.com/i/2026/12/06/f6e81a3f-8de2-4ca4-8765-89b2b142e2cf/curry-injury-return-getty.png" length="2734806" type="image/png" /></item></channel></rss>
