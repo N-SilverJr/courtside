@@ -34,7 +34,7 @@ commit keys.
    - `SUPABASE_URL`, `SUPABASE_ANON_KEY`: same values as `server/.env`
    - `BALLDONTLIE_API_KEY`, `SPORTSCORE_API_KEY`: optional; leave empty
 3. Deploy, then open `https://<your-service>.onrender.com/api/health`. It should return `{"data":{"status":"ok"…}}`.
-4. If the service URL is **not** `https://courtside-api.onrender.com`, change the `/api/:path*` destination in
+4. If the service URL is **not** the one in `vercel.json` (currently `https://courtside-api-al33.onrender.com`), change the `/api/:path*` destination in
    [`vercel.json`](../vercel.json) to match, and push.
 
 ## 3. Client on Vercel
