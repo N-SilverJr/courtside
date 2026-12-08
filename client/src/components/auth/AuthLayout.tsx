@@ -7,7 +7,12 @@ import { authConfigured } from '@/lib/authConfig';
 /** Narrow, centred card for account forms. */
 export function AuthLayout({ title, subtitle, children, footer }: { title: string; subtitle?: ReactNode; children: ReactNode; footer?: ReactNode }) {
   if (!authConfigured) {
-    return <EmptyState title="Accounts aren't available" description="This CourtSide server has no account service configured. You can still follow teams on this device." />;
+    return (
+      <div className="py-4 sm:py-10">
+        <h1 className="display mb-4 text-center text-2xl font-bold">{title}</h1>
+        <EmptyState title="Accounts aren't available" description="This CourtSide server has no account service configured. You can still follow teams on this device." />
+      </div>
+    );
   }
   return (
     <div className="mx-auto w-full max-w-sm py-4 sm:py-10">

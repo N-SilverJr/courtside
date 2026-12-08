@@ -35,5 +35,8 @@ export default defineConfig({
     url: `http://localhost:${PORT}`,
     reuseExistingServer: !process.env.CI,
     timeout: 180_000,
+    // Same build everywhere (CI has no .env): accounts enabled, pointing at a
+    // fake project. Process env beats .env files in Vite; mocks block *.supabase.co.
+    env: { VITE_SUPABASE_URL: 'https://e2e-test.supabase.co', VITE_SUPABASE_ANON_KEY: 'e2e-anon-key' },
   },
 });
